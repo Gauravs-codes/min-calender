@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-size: 40px;
+             margin:10px;
+             padding: 10px;
+             text-align: center;
+             font-weight: 100;
+             font-style:italic;
+            
+        }
+        #center,#month{
+            margin:0px;
+             padding: 0px;
+
+
+        }
+   
+    </style>
+</head>
+<body  style="background-color: rgb(168, 87, 168);display: flex;display: flex;justify-content: center;">
+    <div id="center" style="background-color: white;border-radius: 20px;width: 40%;height: 100%;">
+        <div id="month" style="background-color: red;color: white;border-radius: 10px;">
+
+        </div>
+        <div id="week" style="color: rgb(180, 153, 153);"></div>
+        <div id="date" style="color: black;font-size: 150px;"></div>
+        <div id="year" style="color: rgb(139, 134, 201);"></div>
+    </div>
+    <script>
+        let time=new Date();
+        let month=time.getMonth();
+        let week=time.getDay();
+        let date=time.getDate();
+        let year=time.getFullYear();
+        if(month==0)
+    {
+        month='JANUARY'
+    }
+    else if(month==1)
+    {
+         month='FEBRUARY'
+    }
+     
+    else if(month==2)
+    {
+         month='MARCH'
+    }
+     
+    else if(month==3)
+    {
+         month='APRIL'
+    }
+     else if(month==4)
+    {
+         month='MAY'
+    }
+     
+    else if(month==5)
+    {
+         month='JUNE'
+    }
+     
+    else if(month==6)
+    {
+         month='JULY'
+    }
+     else if(month==7)
+    {
+         month='AUGUST'
+    }
+     
+    else if(month==8)
+    {
+         month='SEPTEMBER'
+    }
+     
+    else if(month==9)
+    {
+         month='OCTOBER'
+    }
+     else if(month==10)
+    {
+         month='NOVEMBER'
+    }
+     
+    else if(month==11)
+    {
+         month='DECEMBER'
+    }
+
+    if(week==0)
+    {
+        week='SUNDAY';
+    }
+      else if(week==1)
+    {
+        week='MO';
+    }
+       else if(week==2)
+    {
+        week='TUESDAY';
+    } 
+    else if(week==3)  
+   
+    {
+        week='WEDNESDAY';
+    }  
+     else if(week==4)
+    {
+        week='THURSDAY';
+    }  
+     else if(week==5)
+    {
+        week='FRIDAY';
+    } 
+      else if(week==6)
+    {
+        week='SATURDAY';
+    }
+
+        console.log(time);
+        console.log(month);
+        console.log(week);
+        console.log(date);
+        console.log(year);
+        document.querySelector('#month').innerText=month;
+        document.querySelector('#week').innerText=week;
+        document.querySelector('#date').innerText=date;
+        document.querySelector('#year').innerText=year;
+
+    </script>
+</body>
+</html>
